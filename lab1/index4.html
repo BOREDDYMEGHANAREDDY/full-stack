@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessibility Best Practices</title>
+</head>
+<body>
+
+    <!-- ================= ACCESSIBLE NAVIGATION ================= -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#form">Form</a></li>
+                <li><a href="#image">Image</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- ================= FORM WITH LABELS ================= -->
+    <section id="form">
+        <h2>Accessible Form</h2>
+
+        <form>
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ================= IMAGE WITH ALT TEXT ================= -->
+    <section id="image">
+        <h2>Accessible Image</h2>
+
+        <img src="college.jpg" 
+             alt="Main entrance of SR University campus">
+    </section>
+
+    <hr>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about">
+        <h2>About Accessibility</h2>
+        <p>
+            This page demonstrates basic web accessibility practices
+            recommended for inclusive web design.
+        </p>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>&copy; 2026 Accessibility Demo</p>
+    </footer>
+
+</body>
+</html>

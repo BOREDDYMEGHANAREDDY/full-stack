@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>E-Commerce Product Page</title>
+</head>
+<body>
+
+    <!-- ================= PRODUCT TITLE ================= -->
+    <h1>Wireless Headphones</h1>
+
+    <!-- ================= PRODUCT IMAGE ================= -->
+    <h2>Product Image</h2>
+    <img src="headphones.jpg"
+         alt="Black wireless headphones with cushioned ear pads"
+         width="200"
+         height="200">
+
+    <hr>
+
+    <!-- ================= PRODUCT DESCRIPTION ================= -->
+    <h2>Product Description</h2>
+    <p>
+        These wireless headphones provide high-quality sound, deep bass,
+        and long battery life. They are comfortable for extended use and
+        suitable for music, calls, and online classes.
+    </p>
+
+    <hr>
+
+    <!-- ================= PRICE TABLE ================= -->
+    <h2>Price Details</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Feature</th>
+            <th>Details</th>
+        </tr>
+        <tr>
+            <td>Original Price</td>
+            <td>₹3,999</td>
+        </tr>
+        <tr>
+            <td>Discount</td>
+            <td>20%</td>
+        </tr>
+        <tr>
+            <td>Final Price</td>
+            <td>₹3,199</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- ================= BUY NOW FORM ================= -->
+    <h2>Buy Now</h2>
+
+    <form>
+        <label for="name">Customer Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="address">Delivery Address:</label><br>
+        <textarea id="address" rows="4" cols="40" required></textarea><br><br>
+
+        <label for="quantity">Quantity:</label><br>
+        <input type="number" id="quantity" min="1" max="5" required><br><br>
+
+        <input type="submit" value="Buy Now">
+        <input type="reset" value="Cancel">
+    </form>
+
+    <hr>
+
+    <!-- ================= FOOTER ================= -->
+    <p>&copy; 2026 Simple E-Commerce Store</p>
+
+</body>
+</html>

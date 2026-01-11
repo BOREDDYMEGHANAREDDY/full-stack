@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>College Event Page</title>
+</head>
+<body>
+
+    <!-- ================= EVENT HEADER ================= -->
+    <header>
+        <h1>Tech Fest 2026</h1>
+        <p>Organized by Department of Computer Science</p>
+    </header>
+
+    <hr>
+
+    <!-- ================= EVENT DETAILS ================= -->
+    <section>
+        <h2>Event Details</h2>
+        <p><b>Event Name:</b> National Level Technical Symposium</p>
+        <p><b>Date:</b> 20 February 2026</p>
+        <p><b>Time:</b> 10:00 AM – 4:00 PM</p>
+        <p><b>Venue:</b> SR University Auditorium</p>
+        <p>
+            Join us for an exciting technical fest featuring coding contests,
+            paper presentations, workshops, and guest lectures.
+        </p>
+    </section>
+
+    <hr>
+
+    <!-- ================= REGISTRATION FORM ================= -->
+    <section>
+        <h2>Event Registration Form</h2>
+
+        <form>
+            <label for="name">Student Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email ID:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="college">College Name:</label><br>
+            <input type="text" id="college" name="college" required><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <br><br>
+
+            <label for="event">Select Event:</label><br>
+            <select id="event" name="event" required>
+                <option value="">-- Select --</option>
+                <option>Coding Contest</option>
+                <option>Paper Presentation</option>
+                <option>Workshop</option>
+            </select>
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+        </form>
+    </section>
+
+    <hr>
+
+    <!-- ================= LOCATION MAP ================= -->
+    <section>
+        <h2>Event Location</h2>
+
+        <iframe 
+            src="https://www.google.com/maps?q=SR%20University%20Warangal&output=embed"
+            width="400"
+            height="300"
+            style="border:0;"
+            allowfullscreen
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <hr>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>&copy; 2026 SR University | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

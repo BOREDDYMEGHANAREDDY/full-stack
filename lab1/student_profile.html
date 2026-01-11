@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Profile</title>
+</head>
+<body>
+
+    <!-- ================= PROFILE HEADER ================= -->
+    <h1>Student Profile</h1>
+
+    <!-- ================= IMAGE ================= -->
+    <h2>Profile Photo</h2>
+    <img src="profile.jpg" 
+         alt="Profile photo of the student"
+         width="150" 
+         height="150">
+
+    <hr>
+
+    <!-- ================= SKILLS LIST ================= -->
+    <h2>Skills</h2>
+    <ul>
+        <li>Python</li>
+        <li>HTML & CSS</li>
+        <li>Data Structures</li>
+        <li>SQL</li>
+    </ul>
+
+    <hr>
+
+    <!-- ================= EDUCATION TABLE ================= -->
+    <h2>Education Details</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year</th>
+        </tr>
+        <tr>
+            <td>B.Tech (CSE)</td>
+            <td>SR University</td>
+            <td>2022 - 2026</td>
+        </tr>
+        <tr>
+            <td>Intermediate</td>
+            <td>Narayana Junior College</td>
+            <td>2020 - 2022</td>
+        </tr>
+        <tr>
+            <td>SSC</td>
+            <td>State Board</td>
+            <td>2020</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- ================= CONTACT FORM ================= -->
+    <h2>Contact Me</h2>
+
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" rows="4" cols="40" required></textarea><br><br>
+
+        <input type="submit" value="Send">
+        <input type="reset" value="Clear">
+    </form>
+
+</body>
+</html>

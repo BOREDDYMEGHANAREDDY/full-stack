@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lists, Tables, and Links</title>
+</head>
+<body>
+
+    <h1>Lists, Tables, and Links Demo</h1>
+
+    <!-- ================= NESTED LIST ================= -->
+    <h2>Nested List: Course → Subjects → Topics</h2>
+
+    <ul>
+        <li>B.Tech - CSE
+            <ul>
+                <li>DSA
+                    <ul>
+                        <li>Arrays</li>
+                        <li>Linked Lists</li>
+                        <li>Stacks</li>
+                    </ul>
+                </li>
+                <li>DBMS
+                    <ul>
+                        <li>ER Model</li>
+                        <li>Normalization</li>
+                        <li>SQL</li>
+                    </ul>
+                </li>
+                <li>Operating Systems
+                    <ul>
+                        <li>Processes</li>
+                        <li>Memory Management</li>
+                        <li>Scheduling</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr>
+
+    <!-- ================= STUDENT TABLE ================= -->
+    <h2>Student Details Table</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Student Name</th>
+            <th>Roll Number</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Anjali</td>
+            <td>101</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Rahul</td>
+            <td>102</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>Meghana</td>
+            <td>103</td>
+            <td>92</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- ================= TIMETABLE ================= -->
+    <h2>Class Timetable</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>Day</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>DSA</td>
+            <td>DBMS</td>
+            <td>OS</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>Maths</td>
+            <td>DSA</td>
+            <td>DBMS</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>OS</td>
+            <td>Maths</td>
+            <td>DSA</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- ================= LINKS ================= -->
+    <h2 id="links">Links Section</h2>
+
+    <!-- Internal Links -->
+    <h3>Internal Links</h3>
+    <a href="#top">Go to Top</a><br>
+    <a href="#timetable">Go to Timetable</a><br>
+    <a href="#links">Go to Links Section</a><br>
+
+    <br>
+
+    <!-- External Link -->
+    <h3>External Link</h3>
+    <a href="https://www.geeksforgeeks.org" target="_blank">
+        Visit GeeksforGeeks
+    </a>
+
+    <!-- Invisible anchors -->
+    <a id="top"></a>
+    <a id="timetable"></a>
+
+</body>
+</html>

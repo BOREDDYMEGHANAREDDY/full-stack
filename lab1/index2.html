@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Forms Demo</title>
+</head>
+<body>
+
+    <h1>Student Registration & Feedback Forms</h1>
+
+    <!-- ================= STUDENT REGISTRATION FORM ================= -->
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <!-- Text, Email, Password -->
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <!-- Min and Max Attribute -->
+        <label>Age:</label><br>
+        <input type="number" name="age" min="18" max="30" required><br><br>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <!-- Checkboxes -->
+        <label>Skills:</label><br>
+        <input type="checkbox" name="skills" value="Python"> Python
+        <input type="checkbox" name="skills" value="Java"> Java
+        <input type="checkbox" name="skills" value="HTML"> HTML
+        <input type="checkbox" name="skills" value="CSS"> CSS
+        <br><br>
+
+        <!-- Dropdown -->
+        <label>Course:</label><br>
+        <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="CSE">Computer Science Engineering</option>
+            <option value="ECE">Electronics & Communication</option>
+            <option value="EEE">Electrical Engineering</option>
+        </select>
+        <br><br>
+
+        <!-- Submit & Reset -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <hr>
+
+    <!-- ================= FEEDBACK FORM ================= -->
+    <h2>Feedback Form</h2>
+
+    <form>
+        <!-- Text Area -->
+        <label>Your Feedback:</label><br>
+        <textarea rows="5" cols="40" required></textarea>
+        <br><br>
+
+        <!-- Rating (Range Input) -->
+        <label>Rating (1 to 5):</label><br>
+        <input type="range" min="1" max="5">
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+
+</body>
+</html>
