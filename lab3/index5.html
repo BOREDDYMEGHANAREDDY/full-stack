@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>hello <h1>JavaScript</h1>
+    <h2> operators  </h2>
+    <script>
+        /*document.write("hello");
+        console.log("Hello hai how are you");
+        alert("Hai");
+        var b=10; var b=20; console.log(b);
+        let a=10; a=20; console.log(a);
+        const c=10;  console.log(c);
+        let name="John"; let lname='Doe';
+        console.log("my name is "+name+" "+lname);
+        function greeting(){ console.log("Good morning");}
+        greeting();
+        const greeting2 =()=> { console.log("Good morning");}
+        greeting2();
+        const greeting3 = name => "Good morning ";
+        console.log(greeting3());
+        function square(x){return x*x;}
+        console.log(square(5));
+        const square2 = x => x*x;
+        console.log(square2(6));
+        function add(a,b){ return a+b;}
+        console.log(add(2,3));
+        const add2 = (a,b) => a+b;
+        console.log(add2(5,7));
+        const numbers=[10,20,30,40,50]; console.log(numbers[4]);
+        const mixed=[10,"hello",true,20.5]; console.log(mixed);
+        console.log(mixed.length);
+        numbers.push(60); console.log(numbers);
+        numbers.pop(); console.log(numbers);   
+        numbers.shift(); console.log(numbers);
+        numbers.unshift(5); console.log(numbers);
+        const doubled=[1,2,3,4,5].map(function(x){ return x*2; });
+        console.log(doubled);
+        const even=numbers.filter(function(x){ return x%2==0; });
+        console.log(even);
+        const firstover2=[1,2,3,4,5,6].find(x=> x>2);
+        console.log(firstover2);
+        const sum=[1,2,3,4,5].reduce((total,num)=>total+num,0);
+        const colors=["red","green","blue"];
+        const[first,second,third]=colors; console.log(first);
+        const[fourth,fifth]=colors; console.log(fifth);*/
+        const user={fname:"John", lname:"Doe", age:30};
+        const {fname, lname, age}=user; console.log(lname);
+        console.log(user);
+        user.email="john@gmail.com";
+        console.log(user);
+        user.designation="developer";
+        console.log(user);
+        delete user.age;
+        console.log(user);  
+        const keys=Object.keys(user);
+        console.log(keys);
+        const values=Object.values(user);
+        console.log(values);
+
+        
+
+    </script>
+    
+</body>
+</html>
